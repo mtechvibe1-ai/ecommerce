@@ -1,0 +1,7 @@
+cart ID:1
+Product: laptop
+quantity:1
+
+cart id: 1
+product: laptop
+quantity: 2
