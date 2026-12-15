@@ -1,6 +1,6 @@
 product id:101
 product name: laptop
-prices: 60000
+prices: 52000
 
 product ID:102
 product name: mobile
@@ -9,3 +9,7 @@ price: 20000
 product id: 103
 product name: tablet
 price: 15000
+
+product id: 104
+product name: keybord
+price: 2000
