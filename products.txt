@@ -1,0 +1,7 @@
+product id:101
+product name: laptop
+prices: 50000
+
+product ID:102
+product name: mobile
+price: 20000
