@@ -1,0 +1,5 @@
+order id: 501
+customer: rahul
+product: laptop
+amount: 50000
+status: pending
