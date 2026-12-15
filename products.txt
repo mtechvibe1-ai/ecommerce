@@ -1,6 +1,6 @@
 product id:101
 product name: laptop
-prices: 50000
+prices: 550000
 
 product ID:102
 product name: mobile
